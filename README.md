@@ -5,8 +5,8 @@ Playlists M3U na pasta [`list/`](list/):
 | Lista | Arquivo |
 |-------|---------|
 | Origon | [`origon_list.m3u`](list/origon_list.m3u) |
-| Falcon (completa) | [`falcon_list.m3u`](list/falcon_list.m3u) |
+| Falcon (parte 1) | [`falcon_list_1.m3u`](list/falcon_list_1.m3u) |
+| Falcon (parte 2) | [`falcon_list_2.m3u`](list/falcon_list_2.m3u) |
+| Falcon (parte 3) | [`falcon_list_3.m3u`](list/falcon_list_3.m3u) |
 
-A Falcon também está dividida em [`falcon_list_1.m3u`](list/falcon_list_1.m3u), [`falcon_list_2.m3u`](list/falcon_list_2.m3u) e [`falcon_list_3.m3u`](list/falcon_list_3.m3u) (mesmo conteúdo, partes menores).
-
-Para regenerar `falcon_list.m3u` localmente: `cat list/falcon_list_{1,2,3}.m3u > list/falcon_list.m3u`
+As três partes da Falcon juntas equivalem à lista completa. Para unificar localmente: `cat list/falcon_list_{1,2,3}.m3u > falcon_list.m3u`
